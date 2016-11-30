@@ -1,8 +1,10 @@
-Connect to local mongo DB, in your terminal:
+Follow this:
+https://github.com/craigdavies7/painting/wiki/Getting-Started
 
-`
-mongo
-`
+Connect to the painting_db container:
+```
+docker exec -it painting_db /bin/bash
+```
 
 To exit mongo, whilst in the terminal:
 
