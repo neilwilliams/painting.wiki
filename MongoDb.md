@@ -12,13 +12,6 @@ To exit mongo, whilst in the terminal:
 exit
 `
 
-Connect to docker mongo, in your terminal:
-(ip address depends on your docker machines IP)
-
-`
-mongo 192.168.99.100:27017
-`
-
 # Creating a new Database, and simple queries
 To create a new database 
 
