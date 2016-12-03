@@ -1,6 +1,6 @@
-## Start your containers using this command instead of docker-compose up:
+## Start your containers:
 ```
-docker-compose run --service-ports painting_web sbt -jvm-debug 9999 run
+docker-compose up
 ```
 
 Then setup a new debug configuration in IntelliJ:
