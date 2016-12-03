@@ -11,3 +11,8 @@ docker-compose up
 ```
 
 Then your server will hopefully be running on http://localhost:9000!
+
+## Cleaning the build after changes
+```
+docker exec -it painting_web sbt clean
+```
