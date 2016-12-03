@@ -1,4 +1,4 @@
-## Start your containers:
+Start your containers:
 ```
 docker-compose up
 ```
