@@ -15,4 +15,4 @@ Click on the little 'bug' icon:
 ![image](https://cloud.githubusercontent.com/assets/1431688/21200898/da16cc8e-c240-11e6-9e0e-7c47a3a551ea.png)
 
 Then you can put breakpoints in the code, and navigate / refresh the browser:
-> http://localhost
+> http://localhost:9000
