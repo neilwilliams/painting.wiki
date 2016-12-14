@@ -11,7 +11,7 @@ docker-compose up
 ```
 
 Then your server will be running on: 
-> http://localhost:9000!
+> http://localhost:9000
 
 For debugging, head over to the [debugging page](https://github.com/craigdavies7/painting/wiki/Debugging)
 
