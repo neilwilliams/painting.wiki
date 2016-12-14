@@ -6,6 +6,11 @@ Connect to the painting_db container:
 docker exec -it painting_db /bin/bash
 ```
 
+Login to.mongo
+```
+mongo
+```
+
 To exit mongo, whilst in the terminal:
 
 `
