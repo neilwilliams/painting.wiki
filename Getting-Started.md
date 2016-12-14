@@ -10,7 +10,10 @@ https://docs.docker.com/engine/installation/mac/
 docker-compose up
 ```
 
-Then your server will hopefully be running on http://localhost:9000!
+Then your server will be running on: 
+> http://localhost:9000!
+
+For debugging, head over to the [debugging page](https://github.com/craigdavies7/painting/wiki/Debugging)
 
 ## Cleaning the build after changes
 ```
