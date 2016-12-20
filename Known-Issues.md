@@ -15,5 +15,6 @@ docker exec -it painting_web sbt clean compile
   - Go to the tab running docker-compose up, press ctrl-c. Then rerun: 
 
     > docker-compose up
-- Refresh the page:
+- Refresh the page:  
+
   > localhost:9000
