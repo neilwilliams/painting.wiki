@@ -1,6 +1,15 @@
 Follow this:
 https://github.com/craigdavies7/painting/wiki/Getting-Started
 
+## Using a Mongo client
+Download and install a client. E.g 
+https://robomongo.org/download
+
+Setup new connection:
+- Address: localhost
+- Port: 27017
+
+## Using the Mongo Shell
 Connect to the painting_db container:
 ```
 docker exec -it painting_db /bin/bash
